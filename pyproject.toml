@@ -1,0 +1,17 @@
+[project]
+name = "moviepilot-plugin-animeguard"
+version = "2.0.0"
+description = "Pre-transfer guard, dry-run simulator, and safe rollback dashboard plugin for MoviePilot V2/V3 anime libraries."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "AnimeGuard Contributors" }
+]
+dependencies = [
+    "requests>=2.28",
+    "apscheduler>=3.10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
