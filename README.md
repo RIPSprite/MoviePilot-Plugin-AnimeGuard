@@ -62,15 +62,15 @@ flowchart TD
 
 ## 安装方式
 
-### 方式一：本地仓库 / 插件市场
+### 方式一：第三方插件市场（推荐，即添即用）
 
-1. 将本仓库地址添加至 MoviePilot 插件市场：
+1. 在 MoviePilot 后台 **插件 → 插件市场 → 插件仓库配置**（或 `app.env` 的 `PLUGIN_MARKET`）中添加：
 
    ```text
-   https://github.com/RIPSprite/MoviePilot-Plugin-AnimeGuard
+   https://github.com/RIPSprite/MoviePilot-Plugin-AnimeGuard/
    ```
 
-   （仓库包含标准的 `package.json`、`package.v2.json`、`icons/animeguard.png` 与 `plugins/animeguard/`。）
+   （仓库采用跨版本共享结构：`package.json` 声明 `v2: true, v3: true`，搭配 `icons/animeguard.png` 与 `plugins/animeguard/`，V2 与 V3 均可直接识别并拉取。）
 2. 在插件市场搜索 **「番剧整理保护」** 并安装。
 3. 本插件兼容 MoviePilot **V2** 与 **V3**，优先使用 `app.sdk.*` 导入，缺失时自动回退至 `app.core.*` / `app.log`。
 
