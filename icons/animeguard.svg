@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="AnimeGuard Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#172042"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shield" x1="18%" y1="8%" x2="82%" y2="96%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="shieldInner" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#191642" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square badge -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#glow)"/>
+  <rect x="10" y="10" width="236" height="236" rx="54" fill="none" stroke="url(#rim)" stroke-width="2.5"/>
+
+  <!-- Subtle protective orbit frame -->
+  <rect x="44" y="44" width="168" height="168" rx="34" fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- Protective shield outer gradient body -->
+  <path d="M128 36
+           L196 63
+           C200 64.6 202.5 68.5 202.5 72.8
+           L202.5 119
+           C202.5 167 171.5 204 128 220
+           C84.5 204 53.5 167 53.5 119
+           L53.5 72.8
+           C53.5 68.5 56 64.6 60 63
+           Z"
+        fill="url(#shield)"/>
+
+  <!-- Shield inner dark glass cavity -->
+  <path d="M128 50
+           L185 72.5
+           C187.5 73.5 189 75.9 189 78.6
+           L189 118
+           C189 158 163 189.5 128 204.5
+           C93 189.5 67 158 67 118
+           L67 78.6
+           C67 75.9 68.5 73.5 71 72.5
+           Z"
+        fill="url(#shieldInner)"/>
+
+  <!-- Film-frame corner accents inside shield -->
+  <rect x="86" y="96" width="8" height="8" rx="2" fill="#38BDF8" fill-opacity="0.55"/>
+  <rect x="86" y="112" width="8" height="8" rx="2" fill="#60A5FA" fill-opacity="0.45"/>
+  <rect x="86" y="128" width="8" height="8" rx="2" fill="#818CF8" fill-opacity="0.55"/>
+  <rect x="86" y="144" width="8" height="8" rx="2" fill="#A78BFA" fill-opacity="0.45"/>
+
+  <!-- Minimalist play triangle (shifted slightly right for optical balance) -->
+  <path d="M112 96
+           C112 91.2 117.3 88.3 121.4 90.8
+           L164.5 116.8
+           C168.4 119.2 168.4 124.8 164.5 127.2
+           L121.4 153.2
+           C117.3 155.7 112 152.8 112 148
+           Z"
+        fill="url(#play)"/>
+</svg>

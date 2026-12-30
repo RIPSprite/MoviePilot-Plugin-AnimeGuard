@@ -1,4 +1,15 @@
-# AnimeGuard（番剧整理保护）v2.0.0
+<p align="center">
+  <img src="icons/animeguard.png" width="112" alt="AnimeGuard" />
+</p>
+
+<h1 align="center">AnimeGuard（番剧整理保护）</h1>
+
+<p align="center">
+  <a href="https://github.com/RIPSprite/MoviePilot-Plugin-AnimeGuard/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/release-v2.0.0-38bdf8?style=flat-square" alt="Release v2.0.0" /></a>
+  <img src="https://img.shields.io/badge/MoviePilot-V2%20%2F%20V3-6366f1?style=flat-square" alt="MoviePilot V2/V3" />
+  <a href="https://github.com/RIPSprite/MoviePilot-Plugin-AnimeGuard/actions/workflows/test.yml"><img src="https://github.com/RIPSprite/MoviePilot-Plugin-AnimeGuard/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square" alt="MIT License" /></a>
+</p>
 
 面向 **MoviePilot V2 / V3** 的开源番剧写入前保护插件。
 
@@ -53,7 +64,13 @@ flowchart TD
 
 ### 方式一：本地仓库 / 插件市场
 
-1. 将本项目根目录或仓库地址添加至 MoviePilot 插件市场（仓库包含标准的 `package.json`、`package.v2.json` 与 `plugins/animeguard/`）。
+1. 将本仓库地址添加至 MoviePilot 插件市场：
+
+   ```text
+   https://github.com/RIPSprite/MoviePilot-Plugin-AnimeGuard
+   ```
+
+   （仓库包含标准的 `package.json`、`package.v2.json`、`icons/animeguard.png` 与 `plugins/animeguard/`。）
 2. 在插件市场搜索 **「番剧整理保护」** 并安装。
 3. 本插件兼容 MoviePilot **V2** 与 **V3**，优先使用 `app.sdk.*` 导入，缺失时自动回退至 `app.core.*` / `app.log`。
 

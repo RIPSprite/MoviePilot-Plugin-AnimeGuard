@@ -104,9 +104,10 @@ class AnimeGuard(_PluginBase):
 
     plugin_name = "番剧整理保护"
     plugin_desc = "写入前检查季集、短篇、降分辨率与同集冲突，提供 Dry-Run 模拟审计面板与识别词快照回滚。"
-    plugin_icon = "words.png"
+    plugin_icon = "https://raw.githubusercontent.com/RIPSprite/MoviePilot-Plugin-AnimeGuard/main/icons/animeguard.png"
     plugin_version = "2.0.0"
-    plugin_author = "AnimeGuard Contributors"
+    plugin_author = "RIPSprite"
+    author_url = "https://github.com/RIPSprite"
     plugin_config_prefix = "AnimeGuard_"
     plugin_order = 20
     auth_level = 1
